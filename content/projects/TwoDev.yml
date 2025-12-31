@@ -1,0 +1,6 @@
+title: TwoDev
+description: Aplikasi digitalisasi untuk Ujian Sertifikasi Kompetensi pada SMKN 24 Jakarta. Aplikasi ini dibuat menggunakan React JS dengan back-end api menggunakan Express JS
+image: projek/twodev.png # Example image of dashboards/finance app
+url: "https://lspsmkn24jakarta.com/twodev"
+tags: ["LSP SMKN 24 Jakarta", "UX Design", "Front-End Dev"]
+date: "2025"

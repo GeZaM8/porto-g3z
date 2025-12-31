@@ -1,0 +1,6 @@
+title: BarCode
+description: Aplikasi Presensi Siswa Sekolah SMKN 24 Jakarta. Aplikasi ini berbasis Android, dibuat menggunakan Jetpack Compose dengan back-end api menggunakan Laravel
+image: projek/barcode.png
+url: "https://github.com/Vlysianna/Barcode-Presence-Apl/releases"
+tags: ["Mobile App"]
+date: "2024"
